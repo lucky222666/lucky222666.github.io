@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yan Chen — inference acceleration, edge computing and networked AI systems.">
+  <meta name="theme-color" content="#043361">
+  <title>Yan Chen | Inference &amp; Edge Systems</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="stylesheet" href="assets/css/site.css?v=c6bbaf8640bd">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="wrapper">
+  <header class="sidebar">
+    <a class="portrait-link" href="#about" aria-label="About Yan Chen"><img class="portrait" src="assets/img/yan-chen.jpg" width="457" height="640" alt="Portrait of Yan Chen"></a>
+    <h1>Yan Chen <span lang="zh">陈艳</span></h1>
+    <p class="position">Ph.D. Candidate<br>Software Engineering</p>
+    <p class="affiliation">Beihang University<br>Beijing, China</p>
+    <a class="email" href="mailto:chenyan200225@gmail.com">chenyan200225@gmail.com</a>
+    <div class="academic-links"><a href="https://scholar.google.com/citations?user=sRHRsYMAAAAJ&hl=en">Google Scholar <span aria-hidden="true">↗</span></a><a href="https://github.com/lucky222666">GitHub <span aria-hidden="true">↗</span></a></div>
+    <p class="graduation">Graduation · June 2027</p>
+    <nav class="section-nav" aria-label="Page sections"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#service">Service</a></nav>
+  </header>
+  <main id="main"><section id="about" class="about-section">
+  <p class="eyebrow">Inference acceleration · Edge computing · Networked systems</p>
+  <h2>About me</h2>
+  <p>I am a Ph.D. candidate in Software Engineering at <a href="https://www.buaa.edu.cn/">Beihang University</a>, advised by <a href="https://soft.buaa.edu.cn/info/1016/1986.htm">Prof. Haiquan Wang</a> and co-advised by <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=oEt7RiIAAAAJ">Prof. Bowen Du</a>. I will graduate in June 2027.</p>
+  <p>My research accelerates inference from both <strong>data and model perspectives</strong>, combining data compression and selective processing with model optimization and parallel inference to reduce computation and communication costs. I am interested in efficient, adaptive AI systems across edge and cloud environments.</p>
+  <p>I visited <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> from October 2025 to September 2026, working with <a href="https://dr.ntu.edu.sg/entities/person/Dmitrii-Ustiugov">Prof. Dmitrii Ustiugov</a> and the HyScale Lab on efficient video and vision-language inference.</p>
+  <p class="research-interests"><span>Research interests</span>Collaborative inference · Task offloading · Data and model optimization · Distributed AI systems</p>
+</section>
+<section id="research">
+  <h2>Research highlights</h2>
+  <div class="research-groups">
+  
+    <article class="research-group">
+      <div class="theme-number" aria-hidden="true">01</div>
+      <div><h3>Resource-Constrained Collaborative Inference</h3><p class="research-question">How should an inference workload be divided and placed when communication, compute and energy are limited?</p><p>I designed and implemented hierarchical model partitioning and task offloading, including the scheduler and inference runtime. My battery-aware work jointly plans image compression and tile placement under latency, quality and energy constraints.</p><div class="work-links"><a href="#paper-hierarchical">Hierarchical offloading <span aria-hidden="true">↓</span></a><a href="#paper-battery-aware">Battery-aware inference <span aria-hidden="true">↓</span></a></div></div>
+    </article>
+  
+    <article class="research-group">
+      <div class="theme-number" aria-hidden="true">02</div>
+      <div><h3>Efficient Video and Multimodal Inference</h3><p class="research-question">How can data and model redundancy be reduced before spending computation and communication?</p><p>I designed Iapetus's content-aware pruning and distributed layer-placement planner, including its runtime and device-replay pipeline. At NTU, I contributed codec-guided selective processing to the vLLM-based CodecSight collaboration.</p><div class="work-links"><a href="#paper-iapetus">Iapetus <span aria-hidden="true">↓</span></a><a href="#paper-codecsight">CodecSight <span aria-hidden="true">↓</span></a></div></div>
+    </article>
+  
+  </div>
+</section>
+<section id="publications">
+  <div class="section-heading"><h2>Publications &amp; public preprints</h2><a class="more-link" href="https://scholar.google.com/citations?user=sRHRsYMAAAAJ&hl=en">Google Scholar ↗</a></div>
+  <p class="section-intro">Published and accepted work, followed by publicly available preprints. Preprints are labeled separately.</p>
+  
+  
+  <div class="publication-filters" aria-label="Filter publications" hidden><button type="button" data-filter="all" aria-pressed="true">All <span>8</span></button><button type="button" data-filter="published" aria-pressed="false">Published / accepted <span>5</span></button><button type="button" data-filter="preprint" aria-pressed="false">Preprints <span>3</span></button><p class="sr-only" role="status" id="filter-status" aria-live="polite"></p></div>
+  <div class="publication-list">
+
+<article id="paper-battery-aware" class="paper" data-group="published">
+  <a class="paper-image" href="https://doi.org/10.1109/TMC.2026.3762967" tabindex="-1" aria-hidden="true"><img src="assets/img/battery-aware.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-published">Accepted</span></p>
+    <h3><a href="https://doi.org/10.1109/TMC.2026.3762967">Battery-Aware Joint Image Compression and Tile-Parallel Offloading in Satellite Edge Computing</a></h3>
+    <p class="authors"><strong>Yan Chen</strong>, Xiaolin Jia, Yunxiang Zhang, Haiquan Wang</p>
+    <p class="venue">IEEE Transactions on Mobile Computing</p>
+    <p class="paper-summary">Jointly plans image compression, tile placement and resource reservations under deadline and battery constraints.</p>
+    
+    <details class="paper-details">
+      <summary>Contribution &amp; validation</summary>
+      <p><strong>My contribution.</strong> I formulated the joint compression and offloading problem and implemented the online planner, resource-reservation and battery-state accounting, and the evaluation pipeline.</p>
+      <p><strong>Validation.</strong> Offline compression/accuracy and latency/energy profiles measured on Jetson AGX Orin calibrate constellation-scale trace simulation. STK supplies contact and sunlight traces for scheduling and battery-state updates.</p>
+    </details>
+    
+    <div class="paper-links"><a href="https://doi.org/10.1109/TMC.2026.3762967">Paper <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-hierarchical" class="paper" data-group="published">
+  <a class="paper-image" href="https://doi.org/10.1109/TMC.2026.3667703" tabindex="-1" aria-hidden="true"><img src="assets/img/hierarchical-testbed.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-published">Published</span><span class="year">2026</span></p>
+    <h3><a href="https://doi.org/10.1109/TMC.2026.3667703">Hierarchical Offloading Optimization for Collaborative DNN Inference in Satellite Edge Computing Networks</a></h3>
+    <p class="authors"><strong>Yan Chen</strong>, Xiaolin Jia, Haiquan Wang</p>
+    <p class="venue">IEEE Transactions on Mobile Computing</p>
+    <p class="paper-summary">Coordinates model partitioning and task offloading across satellite swarms and individual nodes.</p>
+    
+    <details class="paper-details">
+      <summary>Contribution &amp; validation</summary>
+      <p><strong>My contribution.</strong> I formulated the hierarchical offloading problem and implemented swarm-level task allocation, node-level model partitioning and the inference runtime. I led experimental validation and manuscript preparation.</p>
+      <p><strong>Validation.</strong> STK-generated link traces drive an Ubuntu server coupled to Jetson TX2 and Xavier devices. The devices execute node roles in a hardware-in-the-loop prototype, alongside constellation-scale trace evaluation.</p>
+    </details>
+    
+    <div class="paper-links"><a href="https://doi.org/10.1109/TMC.2026.3667703">Paper <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-partitioning" class="paper" data-group="published">
+  <a class="paper-image" href="https://doi.org/10.1109/ICDCS63083.2025.00076" tabindex="-1" aria-hidden="true"><img src="assets/img/partitioning.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-published">Published</span><span class="year">2025</span></p>
+    <h3><a href="https://doi.org/10.1109/ICDCS63083.2025.00076">Partitioning or Not? Hierarchical Task Offloading Optimization in Collaborative Satellite Edge Computing Networks</a></h3>
+    <p class="authors"><strong>Yan Chen</strong>, Haiquan Wang, Jun Liu, Xiaolin Jia, Jiejie Zhao, Han Qiu</p>
+    <p class="venue">IEEE International Conference on Distributed Computing Systems (ICDCS)</p>
+    <p class="paper-summary">Decides when model partitioning is worthwhile and schedules collaborative inference under communication constraints.</p>
+    
+    <details class="paper-details">
+      <summary>Contribution &amp; validation</summary>
+      <p><strong>My contribution.</strong> I designed and implemented the initial HiO2 scheduler, coupling dynamic cut-point selection with collaborative task offloading, and led its evaluation and manuscript preparation.</p>
+      <p><strong>Validation.</strong> Hardware-in-the-loop evaluation combines Jetson devices with STK contact traces, using building- and ship-detection workloads across Starlink and OneWeb configurations.</p>
+    </details>
+    
+    <div class="paper-links"><a href="https://doi.org/10.1109/ICDCS63083.2025.00076">Paper <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-hermes" class="paper" data-group="published">
+  <a class="paper-image" href="https://doi.org/10.1109/WCNC57260.2024.10571149" tabindex="-1" aria-hidden="true"><img src="assets/img/hermes.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-published">Published</span><span class="year">2024</span></p>
+    <h3><a href="https://doi.org/10.1109/WCNC57260.2024.10571149">Hermes: Fast Semi-Asynchronous Federated Learning in LEO Constellations</a></h3>
+    <p class="authors"><strong>Yan Chen</strong>, Jun Liu, Jiejie Zhao, Guanjun Jiang, Haiquan Wang, Bowen Du</p>
+    <p class="venue">IEEE Wireless Communications and Networking Conference (WCNC)</p>
+    <p class="paper-summary">Combines latency-aware model delivery with adaptive semi-asynchronous aggregation in dynamic satellite networks.</p>
+    
+    <div class="paper-links"><a href="https://doi.org/10.1109/WCNC57260.2024.10571149">Paper <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-fpga-video" class="paper" data-group="published">
+  <a class="paper-image" href="https://nyjxxb.ijournals.cn/jcsamen/article/html/20240320" tabindex="-1" aria-hidden="true"><img src="assets/img/fpga-video.svg" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-published">Published</span><span class="year">2024</span></p>
+    <h3><a href="https://nyjxxb.ijournals.cn/jcsamen/article/html/20240320">High-Speed Transmission System for Agricultural Monitoring Video Based on PCIe Cascaded Network Interface</a></h3>
+    <p class="authors">Ruifeng Duan, <strong>Yan Chen</strong><sup>†</sup>, Kai Hong, Jiu Zhang, Haiyan Zhang</p>
+    <p class="venue">Transactions of the Chinese Society for Agricultural Machinery</p>
+    <p class="paper-summary">Implements an FPGA-based multichannel Ethernet and PCIe video data path.</p>
+    
+    <div class="paper-links"><a href="https://nyjxxb.ijournals.cn/jcsamen/article/html/20240320">Paper <span aria-hidden="true">↗</span></a><span class="author-note">† First student author</span></div>
+  </div>
+</article>
+
+<article id="paper-codecsight" class="paper" data-group="preprint">
+  <a class="paper-image" href="https://arxiv.org/abs/2604.06036v5" tabindex="-1" aria-hidden="true"><img src="assets/img/codecsight.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-preprint">Public preprint</span><span class="year">2026</span></p>
+    <h3><a href="https://arxiv.org/abs/2604.06036v5">CodecSight: Leveraging Video Codec Signals for Efficient Streaming VLM Inference</a></h3>
+    <p class="authors">Yulin Zou, Wenyan Chen, <strong>Yan Chen</strong>, Anya Rajan, JooYoung Park, Nitin Shivaraman, Tao Luo, Francisco Romero, Dmitrii Ustiugov</p>
+    <p class="venue">arXiv:2604.06036v5</p>
+    <p class="paper-summary">Uses codec signals to guide selective visual processing and reuse inference state in streaming vision-language models.</p>
+    
+    <details class="paper-details">
+      <summary>Contribution &amp; validation</summary>
+      <p><strong>My contribution.</strong> I contributed to codec-guided selective processing in collaboration with the NTU HyScale Lab.</p>
+      <p><strong>Validation.</strong> The team's vLLM-based system is evaluated with LLaVA-OneVision, InternVL3 and Qwen3-VL on NVIDIA H100 servers, using streaming video workloads.</p>
+    </details>
+    
+    <div class="paper-links"><a href="https://arxiv.org/abs/2604.06036v5">arXiv <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-iapetus" class="paper" data-group="preprint">
+  <a class="paper-image" href="https://arxiv.org/abs/2609.03318v1" tabindex="-1" aria-hidden="true"><img src="assets/img/iapetus.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-preprint">Public preprint</span><span class="year">2026</span></p>
+    <h3><a href="https://arxiv.org/abs/2609.03318v1">Iapetus: Content-Aware Hierarchical Scheduling for Collaborative ViT Inference in LEO Satellite Networks</a></h3>
+    <p class="authors"><strong>Yan Chen</strong>, Yunxiang Zhang, Guanjun Jiang, Haiquan Wang</p>
+    <p class="venue">arXiv:2609.03318v1</p>
+    <p class="paper-summary">Combines content-aware token pruning with hierarchical planning of collaborative Vision Transformer inference.</p>
+    
+    <details class="paper-details">
+      <summary>Contribution &amp; validation</summary>
+      <p><strong>My contribution.</strong> I designed content-aware pruning and layer-placement planning, implemented the distributed scheduler and resource manager, and built the device-replay pipeline for validation.</p>
+      <p><strong>Validation.</strong> The Python/PyTorch prototype replays STK contact and sunlight traces. Two Jetson AGX Orin devices and a desktop host execute model segments, pruning actions and activation transfers while preserving planned layer placements.</p>
+    </details>
+    
+    <div class="paper-links"><a href="https://arxiv.org/abs/2609.03318v1">arXiv <span aria-hidden="true">↗</span></a></div>
+  </div>
+</article>
+
+<article id="paper-repoatlas" class="paper" data-group="preprint">
+  <a class="paper-image" href="https://arxiv.org/abs/2609.16936v1" tabindex="-1" aria-hidden="true"><img src="assets/img/repoatlas.webp" alt="" width="360" height="230" loading="lazy"></a>
+  <div class="paper-content">
+    <p class="paper-venue"><span class="status status-preprint">Public preprint</span><span class="year">2026</span></p>
+    <h3><a href="https://arxiv.org/abs/2609.16936v1">RepoAtlas: Guiding Coding Agents via Evolving Multimodal Repository Views</a></h3>
+    <p class="authors">Yunxiang Zhang, Haiquan Wang, Jiawei Guo, Hanyang Xia, <strong>Yan Chen</strong><sup>*</sup>, Tong Chen, Zhiwei Zhang, Junchen Ye</p>
+    <p class="venue">arXiv:2609.16936v1</p>
+    <p class="paper-summary">Maintains evolving multimodal repository views to support coding agents under context budgets.</p>
+    
+    <div class="paper-links"><a href="https://arxiv.org/abs/2609.16936v1">arXiv <span aria-hidden="true">↗</span></a><span class="author-note">* Corresponding author</span></div>
+  </div>
+</article>
+
+</div>
+
+</section>
+<section id="experience">
+  <h2>Experience &amp; mentoring</h2>
+  <div class="experience-row"><p class="date">2025.10–2026.9</p><div><h3>Nanyang Technological University <span>Singapore</span></h3><p class="role">Visiting Ph.D. Researcher · HyScale Lab</p><p>Collaborated with Prof. Dmitrii Ustiugov’s group on the vLLM-based CodecSight system, contributing codec-guided selective processing for streaming vision-language inference.</p></div></div>
+  <div class="experience-row"><p class="date">2024.1–2025.7</p><div><h3>ZGC Laboratory <span>Beijing, China</span></h3><p class="role">Research Intern · Network Systems Research Division</p><p>Studied task offloading in resource-constrained edge networks.</p></div></div>
+  <div class="experience-row"><p class="date">2022.1–2022.8</p><div><h3>ByteDance <span>Beijing, China</span></h3><p class="role">Backend Developer Intern · Product R&amp;D and Infrastructure Department</p><p>Contributed to the shared backend services platform used across ByteDance products, including Fanqie Novel, Douyin and Volcano Engine.</p></div></div>
+  <div class="experience-note"><h3>Research mentoring &amp; team contribution</h3><p>I have mentored six master’s students. In national research projects, I have led master’s and undergraduate students in implementation, simulation software validation and technical reporting. I also helped refine the research question for <a href="#paper-repoatlas">RepoAtlas</a>, on which I serve as corresponding author.</p></div>
+  <div class="experience-note"><h3>Systems engineering</h3><p>I led projects on Linux kernel monitoring with eBPF and multichannel FPGA–PCIe data transfer, implementing system call tracing, network traffic monitoring, an FPGA TCP/IP stack and a host PCIe driver.</p></div>
+</section>
+<section id="service">
+  <h2>Academic service &amp; teaching</h2>
+  <dl class="service-list"><dt>Reviewer</dt><dd>IEEE Transactions on Mobile Computing; IEEE Wireless Communications and Networking Conference.</dd><dt>Teaching assistant</dt><dd><em>Fundamentals of Computer Networks</em> (undergraduate level).</dd><dt>Teaching assistant</dt><dd><em>Mathematical Statistics</em> (graduate level).</dd><dt>Volunteer</dt><dd>IEEE International Conference on Information and Communication Networks, Beijing, China, August 2025.</dd></dl>
+</section>
+</main>
+</div>
+<footer class="site-footer"><span>© Yan Chen</span></footer>
+</body>
+</html>
